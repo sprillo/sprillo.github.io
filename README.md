@@ -6,6 +6,8 @@ As part of my work, I developed [CherryML](https://rdcu.be/dfGuF), a scalable co
 Building on this work, I conceived a generalization of the CherryML framework to enable the training of deep models of protein evolution in time and initiated the research project that culminated in [PEINT](https://www.nature.com/articles/s41586-026-11370-1), published in *Nature*.
 You can read the press release [here](https://innovativegenomics.org/news/ai-model-peint-protein-evolution/).
 
+I can be reached at sprillo [at] berkeley [dot] edu.
+
 ## Publications
 
 See my [Google Scholar](https://scholar.google.com/citations?user=dvJiM_kAAAAJ) page for the most up-to-date list of publications and preprints.
