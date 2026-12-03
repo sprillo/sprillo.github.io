@@ -1,14 +1,10 @@
 ## About
 
-I completed my PhD in the department of Electrical Engineering and Computer Science at UC Berkeley, advised by [Yun S. Song](http://people.eecs.berkeley.edu/~yss/) and [Nir Yosef](https://niryosef.wordpress.com/group/).
-Broadly speaking, I work on mathematical and computational biology.
-More specifically, I am interested in statistical phylogenetics and its intersection with single-cell biology.
-Two key areas I am interested in are protein evolution and cancer evolution.
-Methodologically, my work is themed around finding clever tradeoffs between computational efficiency and statistical efficiency (or accuracy) when analyzing large biological datasets.
-Indeed, many biological datasets have reached a point where they are too large to analyze with conventional methods, and more clever, scalable methods are needed.
-Here, by 'clever' we mean that the increased scalability comes at a small cost of accuracy.
-The best example of this is my work on [CherryML](https://rdcu.be/dfGuF) for rate matrix estimation, where we developed a method that is _thousands_ of times faster than the state-of-the-art, while being only two times less statistically efficient (rather than thousands, which would be trivially achievable by subsampling the dataset).
-This has enabled fitting deep models of protein evolution for the first time, see our recent preprint *[Deep models of protein evolution in time generate realistic evolutionary trajectories and functional proteins](https://pmc.ncbi.nlm.nih.gov/articles/PMC12934657/)*.
+I completed my PhD in the department of Electrical Engineering and Computer Sciences at UC Berkeley, advised by [Yun S. Song](http://people.eecs.berkeley.edu/~yss/) and [Nir Yosef](https://niryosef.wordpress.com/group/).
+Broadly speaking, I work on mathematical and computational biology, with particular interests in statistical phylogenetics and cancer evolution.
+As part of my work, I developed [CherryML](https://rdcu.be/dfGuF), a scalable composite-likelihood-based framework for estimating classical models of protein evolution that is thousands of times faster than the prior state of the art.
+Building on this work, I conceived a generalization of the CherryML framework to enable the training of deep models of protein evolution in time, culminating in [PEINT](https://www.nature.com/articles/s41586-026-11370-1), published in *Nature*.
+You can read the press release [here](https://innovativegenomics.org/news/ai-model-peint-protein-evolution/).
 
 ## Publications
 
